@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>HPS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="HPS_files/style_v5Sl.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>Daniel Rubio-Ejchel</h1>
+</div>
+
+<div class="navbar">
+	<main>
+  <a href="https://websites.umich.edu/danrubio/index.html">Home</a>
+  <a href="https://websites.umich.edu/danrubio/hps.html" class="active">HPS</a>
+  <a href="https://websites.umich.edu/danrubio/mechproj.html">Mechanical Projects</a>
+  <a href="https://websites.umich.edu/danrubio/csproj.html">C++/Matlab Projects</a>
+  <a href="https://www.linkedin.com/in/daniel-rubio-ejchel-299371165/" class="right">My Linkedin</a>
+   </main>
+</div>
+
+<div class="row">
+
+<div class="tab">
+  <button class="tablinks" onclick="openTab(event, 'What')" id="defaultOpen"><b>What is HPS</b></button>
+  <!--
+  <button class="tablinks" onclick="openTab(event, 'Drivetrain')"><b>Drivetrain Improvements</b></button>
+  <button class="tablinks" onclick="openTab(event, 'Fiberglass')"><b>Fiberglass Layups</b></button>
+  -->
+  <button class="tablinks active" onclick="openTab(event, 'Pool')"><b>Pool Testing</b></button>
+</div>
+
+<div id="What" class="tabcontent" style="display: none;">
+  <h3>What is HPS</h3>
+  <p>Human Powered Submarine is a student build team operating out of the <a href="https://teamprojects.engin.umich.edu/about/">Wilson Student Team Project Center</a>. We design, manufacture, test and compete in a fully-flooded pedal-powered submarine. I was an active member of HPS from my first semester of freshman year until I graduated. I held the Manufacturing Lead Position my sophomore year, I was the Junior and Senior Drivetrain Lead my Junior and Senior years, respectivley.
+  <br>
+  <br>
+  If you are interested in learning more or seeing what the team is up to now, go check out <a href="https://www.hps.engin.umich.edu/">their website!</a>
+  </p>
+  <center><img src="HPS_files/teamPicture_v5Sl.JPG" style="width:650px;"></center>
+
+</div>
+<!--
+<div id="Drivetrain" class="tabcontent">
+  <h3>Drivetrain Improvements</h3>
+  <p>TODO</p>
+</div>
+
+<div id="Fiberglass" class="tabcontent">
+  <h3>Fiberglass Layups</h3>
+  <p>TODO</p>
+</div>
+-->
+<div id="Pool" class="tabcontent" style="display: block;">
+  <h3>Pool Testing</h3>
+  <p>HPS tests in the Canham Natatorium diving well on the U of M campus and in the U of M Marine Hydrodynamics Lab tow tank.</p>
+   <center><video width="650px" controls="controls">
+    <source src="HPS_files/goTime_v5Sl.m4v" type="video/m4v">
+  Your browser does not support the video tag.
+  </video><center>
+</center></center></div>
+
+<script>
+function openTab(evt, tabName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(tabName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+
+// Get the element with id="defaultOpen" and click on it
+
+document.getElementById("defaultOpen").click();
+
+if (window.location.hash != "") {
+	var tabName = window.location.hash.substring(1, window.location.hash.length);
+	var i, tabref, tablinks;
+	tabref = document.getElementsByClassName("tabcontent");
+	tablinks = document.getElementsByClassName("tablinks")
+	for (i = 0; i < tabref.length; i++){
+		if (tabref[i].id == tabName){
+			tablinks[i].click();
+		}
+	}
+
+}
+</script>
+
+</div>
+
+<div class="footer">
+  <h2>Contact me</h2>
+  <p><a href="mailto:danielrubioej@gmail.com" target="_blank">danielrubioej@gmail.com</a></p> (734) 277-6223<p></p>
+</div>
+</body>
+</html>

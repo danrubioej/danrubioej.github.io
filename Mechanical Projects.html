@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>Mechanical Projects</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="Mechanical%20Projects_files/style_JjDS.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>Daniel Rubio-Ejchel</h1>
+</div>
+
+<div class="navbar">
+	<main>
+  <a href="https://websites.umich.edu/danrubio/index.html">Home</a>
+  <a href="https://websites.umich.edu/danrubio/hps.html">HPS</a>
+  <a href="https://websites.umich.edu/danrubio/mechproj.html" class="active">Mechanical Projects</a>
+  <a href="https://websites.umich.edu/danrubio/csproj.html">C++/Matlab Projects</a>
+  <a href="https://www.linkedin.com/in/daniel-rubio-ejchel-299371165/" class="right">My Linkedin</a>
+   </main>
+</div>
+
+<div class="row">
+
+<div class="tab">
+  <button class="tablinks active" onclick="openTab(event, 'What')" id="defaultOpen"><b>Laboratory Abroad</b></button>
+  <button class="tablinks" onclick="openTab(event, 'RMP')"><b>Robot Machine Player</b></button>
+  <button class="tablinks" onclick="openTab(event, 'ipod')"><b>iPod Surgery</b></button>
+  <!--
+  <button class="tablinks" onclick="openTab(event, 'Linkage')"><b>Autonomous Ball Sorter</b></button>
+  -->
+  <button class="tablinks" onclick="openTab(event, 'Solar')"><b>Solar-Powered Bluetooth Car</b></button>
+</div>
+
+<div id="What" class="tabcontent" style="display: block;">
+  <h2>Laboratory Abroad</h2>
+  <h3>VM 395: Self-designed Experiment</h3>
+  <center><img src="Mechanical%20Projects_files/accelerometer_setup_JjDS.JPG" style="width:400px;"></center>
+  <p>
+    In the Summer of 2019 I travelled abroad to Shanghia, China and I took an experiment and
+    report based laboratory class. For our final project we were given a device or a situation
+    and we had to generate our own experiment and produce a report and a presentation on said
+    thing. My group was given an accelerometer that was sensitive up to 50 Gs of acceleration.
+    50 Gs is a considerable amount, so I designed a jig that would attach one meter of extruded
+    aluminum rod to a hefty motor using CNC machined aluminum, a slip ring, and some 3D printed parts.
+    Using this contraption we were able to create a calibration curve and affirm the behavior
+    of the accelerometer by spinning it at different speeds and measuring the angular velocity
+    using a tachometer and comparing that to the output of the chip. Here is a video of it in action:
+  </p>
+  <center><video width="650px" controls="controls">
+   <source src="Mechanical%20Projects_files/landscape_spinning_JjDS.mp4" type="video/mp4">
+ Your browser does not support the video tag.
+ </video><center>
+   <p>
+     And here is a video of it spinning very quickly in slow motion (please forgive the vertical video):
+   </p>
+   <center><video width="650px" controls="controls">
+    <source src="Mechanical%20Projects_files/slowmo_spinning_JjDS.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+      </video><center>
+
+</center></center></center></center></div>
+
+<div id="RMP" class="tabcontent" style="display: none;">
+  <h2>Robot Machine Player</h2>
+  <h3>ME 250: Design &amp; Manufacturing I</h3>
+  <p>
+    For my sophomore year Mechanical Engineering Design class we were tasked with making a "robot machine player"
+    (shortened to RMP) for a classwide competition. The competition was set up as an arena style game where the
+    objective is to move cubes that were scattered around the playing field into designated baskets and score.
+    Each team was made up of four RMP's each with a 5-6 person team designing, manufacturing, testing and piloting
+    them. Our robot was robust and effective at its designated task, which was collecting bulk volumes of cubes and
+    bringing them near a basket so that another RMP could score those cubes individually (this was a "challenge" basket
+    that was high up in the air compared to the other one). While our 4-robod team did not fair very well at the competition,
+    our RMP was the only one that was able to complete their designated task by competition time.
+  </p>
+  <center><video width="650px" controls="controls">
+   <source src="Mechanical%20Projects_files/RMPTesting_JjDS.mp4" type="video/mp4">
+ Your browser does not support the video tag.
+ </video><center>
+</center></center></div>
+
+<div id="ipod" class="tabcontent" style="display: none;">
+  <h2>256 Gb iPod Mini</h2>
+  <h3>Personal Project</h3>
+  <p>
+    This was a project I did over the summer for fun, it wasn't very involved but I am very amused by it.
+	I had and lost an iPod nano when I was a kid, and even though nowadays I mostly use music streaming services
+	there's nothing quite like using a physical click wheel to scroll through albums and playlists of mp3s ripped
+	from my Dad's expansive cd collection. I saw online that these iPod Mini models were relatively easy to open,
+	and the pinouts for the MicroDrives were the same as compact flash camera storage drives - which now have adapters
+	to fit sd cards, so you can put absurds amounts of flash storage where tiny 2-4 gig hard drives had been.
+	So I did just that.
+	I got one of those ipods secondhand for pretty cheap, an adapter, a 256 gig microSD, and a new battery to
+	replace since I was going to be messing around in there anyways. Of course when my Dad saw that I was
+	doing this he was visibly jealous (we both have the same geeky tendancies) so I made him one too.
+	I think he really enjoyed it as a father's day present.
+
+  </p>
+ 	<center>
+		<img src="Mechanical%20Projects_files/ipodSurgery_JjDS.jpeg" style="width:400px;">
+		<img src="Mechanical%20Projects_files/ipodPapa_JjDS.jpeg" style="width:400px;">
+		<img src="Mechanical%20Projects_files/ipodStorage_JjDS.jpeg" style="width:400px;">
+	<center>
+</center></center></div>
+<!--
+<div id="Linkage" class="tabcontent">
+  <h2>Autonomous Ball Sorter</h2>
+  <h3>ME 350: Design & Manufacturing II</h3>
+  <p>TODO
+  </p>
+</div>
+-->
+<div id="Solar" class="tabcontent" style="display: none;">
+  <h2>Solar-Powered Bluetooth Car</h2>
+  <h3>Engineering 100: Intro to Engineering </h3>
+  <center><img src="Mechanical%20Projects_files/RMP_JjDS.jpg" style="width:400px;"></center>
+  <p>
+    For my intro Engineering class we were given an arduino kit, a car kit, some photosensitive chips,
+    and a solar panel and tasked with creating a bluetooth controlled car that would also wander in an
+    "autonomous mode" with colission detection. The car would drive around avoiding walls and obstacles
+    all the while pivoting a dual-gimbal assembly to point the solar panel towards the overhead lamp.
+    This was done in a five person team where I focused on the gimbal-solar panel assembly and wiring.
+    I enjoyed this project very much and I learned how to trust abstraction from my teammates and that I
+    enjoy working in a hands on fashion with mechatronic components.
+  </p>
+   <center><video width="650px" controls="controls">
+    <source src="Mechanical%20Projects_files/RMP_moving_JjDS.mov" type="video/quicktime">
+  Your browser does not support the video tag.
+  </video><center>
+</center></center></div>
+
+
+<script>
+function openTab(evt, tabName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(tabName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+
+// Get the element with id="defaultOpen" and click on it
+
+document.getElementById("defaultOpen").click();
+
+if (window.location.hash != "") {
+	var tabName = window.location.hash.substring(1, window.location.hash.length);
+	var i, tabref, tablinks;
+	tabref = document.getElementsByClassName("tabcontent");
+	tablinks = document.getElementsByClassName("tablinks")
+	for (i = 0; i < tabref.length; i++){
+		if (tabref[i].id == tabName){
+			tablinks[i].click();
+		}
+	}
+
+}
+</script>
+
+</div>
+
+<div class="footer">
+  <h2>Contact me</h2>
+  <p><a href="mailto:danielrubioej@gmail.com" target="_blank">danielrubioej@gmail.com</a></p> (734) 277-6223<p></p>
+</div>
+</body>
+</html>

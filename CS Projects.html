@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>CS Projects</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="CS%20Projects_files/style_TgUp.css">
+
+</head>
+<body>
+
+<div class="header">
+  <h1>Daniel Rubio-Ejchel</h1>
+</div>
+
+<div class="navbar">
+	<main>
+  <a href="https://websites.umich.edu/danrubio/index.html">Home</a>
+  <a href="https://websites.umich.edu/danrubio/hps.html">HPS</a>
+  <a href="https://websites.umich.edu/danrubio/mechproj.html">Mechanical Projects</a>
+  <a href="https://websites.umich.edu/danrubio/csproj.html" class="active">C++/Matlab Projects</a>
+  <a href="https://www.linkedin.com/in/daniel-rubio-ejchel-299371165/" class="right">My Linkedin</a>
+   </main>
+</div>
+
+<div class="row">
+
+<div class="tab">
+  <button class="tablinks active" onclick="openTab(event, 'What')" id="defaultOpen"><b>Computer Science Minor</b></button>
+  <button class="tablinks" onclick="openTab(event, 'ThisSite')"><b>This Website</b></button>
+  <button class="tablinks" onclick="openTab(event, 'Euchre')"><b>Euchre (C++)</b></button>
+  <button class="tablinks" onclick="openTab(event, 'Cigar')"><b>"Cigar Box" PID Post-Processing (Matlab)</b></button>
+
+</div>
+
+<div id="What" class="tabcontent" style="display: block;">
+  <h3>Computer Science Minor</h3>
+  <p>I am almost all of the way through my computer science minor. I have taken Intro Computer Programming,
+     Programming and Data Structures, Discrete Math, Data Structures and Algorithms. I am currently taking
+     Web Systems as my upper level class to round off the minor.
+     I have formally learned Matlab and C++, and I am self taught in HTML and CSS, and this site incorporates
+     elements of JavaScript although I have not used that very much. I am also more formally learning some
+     Python in my Web Systems class.
+  </p>
+
+</div>
+
+<div id="ThisSite" class="tabcontent" style="display: none;">
+  <h3>This Website</h3>
+  <p>I created this website using HTML, CSS, and JavaScript. I began manipulating HTML when I became the Webmaster
+    for my chapter of the American Society of Mechanical Engineers. At first I just changed text within the site,
+    but eventually I worked my way up into being competent enough to create my own website from the ground up,
+    which is what I did. I am self taught up to this point but I am currently in Web Systems as my upper level
+    Computer Science class since I became interested in the topic. In that class we are learning about how the
+    internet generally works as well as how to create static and dynamic pages using Python frameworks.
+  </p>
+  <br>
+  <p>
+    Honestly, making this website was the fun part, the tedious part was filling it out with all of the content
+    and finding old pictues and videos to make it more interesting.
+  </p>
+
+</div>
+
+<div id="Euchre" class="tabcontent" style="display: none;">
+  <h3>Euchre (EECS 280, Programming and Data Structures)</h3>
+  <p>One of my favorite projects I have done in computer Science is euchre. I implemented the midwestern card game euchre in C++ with a built in "simple player" allowing for independent play.</p>
+</div>
+
+<div id="Cigar" class="tabcontent" style="display: none;">
+  <h3>Cigar Box PID Controller</h3>
+  <p>The best engineer is a lazy engineer.
+	  <br>
+	  <br>
+	  In my Dynamics and Controls class we were given a "Cigar Box" PID controller to do experiments throughout the semester in groups of three. The Cigar Box consisted of an arduino wired to two faders and some potentiometers which would interface with Simulink for to perform the experiments and collect data. In the most interesting experiment we were tasked with quantifying an unknown transfer function by experimentally creating a Bode Plot.
+  	<br>
+	<br>
+	Being lazy engineers, we automated the repetitive task of collecting data by creating a Matlab script that would facilitate the process. The script would display the entire range of data and request a begining time and end time that the user would obtain from visual inspection -  this allowed us to select a range of data with acceptable noise and a recognizable sinusoid. The script would then extract the phase and magnetude differences of the given range and record them for us. Here is some sample data:
+	<br>
+	</p><center><img class="center" src="CS%20Projects_files/sampledata_TgUp.png" style="width:400px;"></center>
+	<br>
+	And here is our final Bode Plot:
+	<br>
+	<br>
+	<center><img class="center" src="CS%20Projects_files/bodemag_TgUp.png" style="width:325px;"><img class="center" src="CS%20Projects_files/bodephase_TgUp.png" style="width:325px;"></center>
+	<br>
+	Using this plot we were able to determine from the final runoff that the unknown controller was a second order system.
+  <p></p>
+</div>
+
+
+<script>
+function openTab(evt, tabName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(tabName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+
+// Get the element with id="defaultOpen" and click on it
+
+document.getElementById("defaultOpen").click();
+
+if (window.location.hash != "") {
+	var tabName = window.location.hash.substring(1, window.location.hash.length);
+	var i, tabref, tablinks;
+	tabref = document.getElementsByClassName("tabcontent");
+	tablinks = document.getElementsByClassName("tablinks")
+	for (i = 0; i < tabref.length; i++){
+		if (tabref[i].id == tabName){
+			tablinks[i].click();
+		}
+	}
+
+}
+</script>
+
+</div>
+
+<div class="footer">
+  <h2>Contact me</h2>
+  <p><a href="mailto:danielrubioej@gmail.com" target="_blank">danielrubioej@gmail.com</a></p> (734) 277-6223<p></p>
+</div>
+</body>
+</html>
